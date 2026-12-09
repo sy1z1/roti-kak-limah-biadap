@@ -1,0 +1,54 @@
+[
+  {
+    "role": "Manager",
+    "emp_id": "EMP-10001",
+    "first_name": "Aiman",
+    "last_name": "Hakim",
+    "salary": 5500.0,
+    "default_shift": "Morning",
+    "status": "Active",
+    "email": "aiman.hakim@ems.local",
+    "phone": "012-1110001",
+    "audit_logs": [],
+    "department": "Operations"
+  },
+  {
+    "role": "Cook",
+    "emp_id": "EMP-10002",
+    "first_name": "Farah",
+    "last_name": "Nadia",
+    "salary": 3200.0,
+    "default_shift": "Morning",
+    "status": "Active",
+    "email": "farah.nadia@ems.local",
+    "phone": "012-1110002",
+    "audit_logs": [],
+    "cert_expiry": "2027-08-15"
+  },
+  {
+    "role": "Attendant",
+    "emp_id": "EMP-10003",
+    "first_name": "Daniel",
+    "last_name": "Lim",
+    "salary": 2400.0,
+    "default_shift": "Afternoon",
+    "status": "Active",
+    "email": "daniel.lim@ems.local",
+    "phone": "012-1110003",
+    "audit_logs": [],
+    "workstation": "Counter B"
+  },
+  {
+    "role": "Mechanic",
+    "emp_id": "EMP-10004",
+    "first_name": "Ravi",
+    "last_name": "Kumar",
+    "salary": 3600.0,
+    "default_shift": "Afternoon",
+    "status": "Active",
+    "email": "ravi.kumar@ems.local",
+    "phone": "012-1110004",
+    "audit_logs": [],
+    "toolset_id": "TOOL-M04"
+  }
+]

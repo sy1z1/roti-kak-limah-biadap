@@ -1,0 +1,155 @@
+[
+  {
+    "report_id": "REP-1001",
+    "title": "Accounting Report 2026-11",
+    "generated_by": "HR-001",
+    "generated_at": "2026-12-09T18:23:02",
+    "notes": "Seeded accounting report",
+    "is_exported": false,
+    "report_type": "AccountingReport",
+    "pay_period": "2026-11",
+    "gross_payroll": 15410.0,
+    "cost_by_role": {
+      "Manager": 6000.0,
+      "Cook": 3260.0,
+      "Attendant": 2400.0,
+      "Mechanic": 3750.0
+    },
+    "cost_by_shift": {
+      "Morning": 9260.0,
+      "Afternoon": 6150.0
+    },
+    "salary_lines": [
+      {
+        "emp_id": "EMP-10001",
+        "name": "Aiman Hakim",
+        "role": "Manager",
+        "shift": "Morning",
+        "base_salary": 5500.0,
+        "overtime_hours": 0.0,
+        "gross_pay": 6000.0
+      },
+      {
+        "emp_id": "EMP-10002",
+        "name": "Farah Nadia",
+        "role": "Cook",
+        "shift": "Morning",
+        "base_salary": 3200.0,
+        "overtime_hours": 2.0,
+        "gross_pay": 3260.0
+      },
+      {
+        "emp_id": "EMP-10003",
+        "name": "Daniel Lim",
+        "role": "Attendant",
+        "shift": "Afternoon",
+        "base_salary": 2400.0,
+        "overtime_hours": 0.0,
+        "gross_pay": 2400.0
+      },
+      {
+        "emp_id": "EMP-10004",
+        "name": "Ravi Kumar",
+        "role": "Mechanic",
+        "shift": "Afternoon",
+        "base_salary": 3600.0,
+        "overtime_hours": 0.0,
+        "gross_pay": 3750.0
+      }
+    ]
+  },
+  {
+    "report_id": "REP-1002",
+    "title": "Staffing Report Current",
+    "generated_by": "HR-001",
+    "generated_at": "2026-12-09T18:23:02",
+    "notes": "Seeded staffing report",
+    "is_exported": false,
+    "report_type": "StaffingReport",
+    "scope": "Current",
+    "total_headcount": 4,
+    "headcount_by_role": {
+      "Manager": 1,
+      "Cook": 1,
+      "Attendant": 1,
+      "Mechanic": 1
+    },
+    "headcount_by_shift": {
+      "Morning": 2,
+      "Afternoon": 2
+    },
+    "role_shift_matrix": {
+      "Manager": {
+        "Morning": 1
+      },
+      "Cook": {
+        "Morning": 1
+      },
+      "Attendant": {
+        "Afternoon": 1
+      },
+      "Mechanic": {
+        "Afternoon": 1
+      }
+    }
+  },
+  {
+    "report_id": "REP-1003",
+    "title": "Accounting Report 2026-10 (Archived)",
+    "generated_by": "HR-001",
+    "generated_at": "2026-12-09T18:23:02",
+    "notes": "Archived period",
+    "is_exported": false,
+    "report_type": "AccountingReport",
+    "pay_period": "2026-10",
+    "gross_payroll": 15350.0,
+    "cost_by_role": {
+      "Manager": 6000.0,
+      "Cook": 3200.0,
+      "Attendant": 2400.0,
+      "Mechanic": 3750.0
+    },
+    "cost_by_shift": {
+      "Morning": 9200.0,
+      "Afternoon": 6150.0
+    },
+    "salary_lines": [
+      {
+        "emp_id": "EMP-10001",
+        "name": "Aiman Hakim",
+        "role": "Manager",
+        "shift": "Morning",
+        "base_salary": 5500.0,
+        "overtime_hours": 0.0,
+        "gross_pay": 6000.0
+      },
+      {
+        "emp_id": "EMP-10002",
+        "name": "Farah Nadia",
+        "role": "Cook",
+        "shift": "Morning",
+        "base_salary": 3200.0,
+        "overtime_hours": 0.0,
+        "gross_pay": 3200.0
+      },
+      {
+        "emp_id": "EMP-10003",
+        "name": "Daniel Lim",
+        "role": "Attendant",
+        "shift": "Afternoon",
+        "base_salary": 2400.0,
+        "overtime_hours": 0.0,
+        "gross_pay": 2400.0
+      },
+      {
+        "emp_id": "EMP-10004",
+        "name": "Ravi Kumar",
+        "role": "Mechanic",
+        "shift": "Afternoon",
+        "base_salary": 3600.0,
+        "overtime_hours": 0.0,
+        "gross_pay": 3750.0
+      }
+    ]
+  }
+]

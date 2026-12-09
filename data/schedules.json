@@ -1,0 +1,63 @@
+{
+  "roster_id": "ROSTER-MAIN",
+  "min_roles_required": {
+    "Cook": 1
+  },
+  "unavailable_dates": {},
+  "assignments": [
+    {
+      "record_id": "SHF-1001",
+      "emp_id": "EMP-10002",
+      "record_date": "2026-12-10",
+      "status": "Scheduled",
+      "created_at": "2026-12-09T18:23:02",
+      "record_type": "ShiftAssignment",
+      "shift_type": "Morning",
+      "assigned_by": "HR-001",
+      "is_swap": false,
+      "availability": "Scheduled"
+    },
+    {
+      "record_id": "SHF-1002",
+      "emp_id": "EMP-10003",
+      "record_date": "2026-12-10",
+      "status": "Scheduled",
+      "created_at": "2026-12-09T18:23:02",
+      "record_type": "ShiftAssignment",
+      "shift_type": "Afternoon",
+      "assigned_by": "HR-001",
+      "is_swap": false,
+      "availability": "Scheduled"
+    }
+  ],
+  "attendance": [
+    {
+      "record_id": "ATT-1001",
+      "emp_id": "EMP-10002",
+      "record_date": "2026-12-09",
+      "status": "Completed",
+      "created_at": "2026-12-09T18:23:02",
+      "record_type": "AttendanceRecord",
+      "shift_type": "Morning",
+      "clock_in_time": "08:00",
+      "clock_out_time": "18:00",
+      "is_late": false,
+      "overtime_hours": 2.0
+    }
+  ],
+  "leave_requests": [
+    {
+      "record_id": "LVE-1001",
+      "emp_id": "EMP-10004",
+      "record_date": "2026-12-15",
+      "status": "Pending",
+      "created_at": "2026-12-09T18:23:02",
+      "record_type": "LeaveRequest",
+      "leave_type": "Annual",
+      "end_date": "2026-12-16",
+      "days_requested": 2,
+      "decision_reason": ""
+    }
+  ],
+  "leave_balances": {}
+}
