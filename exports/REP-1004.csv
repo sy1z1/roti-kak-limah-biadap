@@ -1,0 +1,11 @@
+Staffing Report - Current
+Report ID: REP-1004 | Generated: 2026-12-10T21:22:01 by HR-001
+------------------------------------------------------------
+Total Headcount (Active): 4
+"Headcount by Role: Manager=1, Cook=1, Attendant=1, Mechanic=1"
+"Headcount by Shift: Morning=2, Afternoon=2"
+Role x Shift Matrix:
+  Manager: Morning=1
+  Cook: Morning=1
+  Attendant: Afternoon=1
+  Mechanic: Afternoon=1
